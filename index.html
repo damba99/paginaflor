@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Florencia Velazques A. | Abogada tributarista en Salta · Pymes y empresas</title>
   <meta name="description" content="Abogada en Salta especializada en derecho tributario, societario y laboral para pymes, emprendedores y empleadores. Defensa ante ARCA y DGR (Rentas), sociedades y prevención laboral. Consultas por WhatsApp." />
-  <link rel="canonical" href="https://abogadaflorenciavelazques.com.ar/" />
+  <link rel="canonical" href="https://abgflorencia.com.ar/" />
   <meta name="theme-color" content="#F6F3EC" />
 
   <!-- Open Graph / redes -->
@@ -14,8 +14,8 @@
   <meta property="og:site_name" content="Florencia Velazques A. · Abogada" />
   <meta property="og:title" content="Florencia Velazques A. | Abogada tributarista para pymes" />
   <meta property="og:description" content="Derecho tributario, societario y laboral para pymes, emprendedores y empleadores en Salta." />
-  <meta property="og:url" content="https://abogadaflorenciavelazques.com.ar/" />
-  <meta property="og:image" content="https://abogadaflorenciavelazques.com.ar/images/web/og-image.jpg" />
+  <meta property="og:url" content="https://abgflorencia.com.ar/" />
+  <meta property="og:image" content="https://abgflorencia.com.ar/images/web/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" type="image/svg+xml" href="images/logos/favicon.svg" />
@@ -34,8 +34,8 @@
     "@type": "LegalService",
     "name": "Estudio Jurídico Integral Velazques Ayarde",
     "alternateName": "Florencia Velazques A. · Abogada",
-    "url": "https://abogadaflorenciavelazques.com.ar/",
-    "image": "https://abogadaflorenciavelazques.com.ar/images/web/og-image.jpg",
+    "url": "https://abgflorencia.com.ar/",
+    "image": "https://abgflorencia.com.ar/images/web/og-image.jpg",
     "telephone": "+5493876570793",
     "email": "abogadaflorenciavelazques@gmail.com",
     "address": {
@@ -63,11 +63,26 @@
     gtag('js', new Date());
     gtag('config', 'G-CFF88H186Z');
   </script>
+  <script>try{if(!sessionStorage.getItem('fv_intro'))document.documentElement.classList.add('js-intro')}catch(e){}</script>
   <script defer src="scripts/site.js"></script>
 </head>
 <body>
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- Intro con el monograma (solo la primera vez por sesión) -->
+<div class="intro" aria-hidden="true">
+  <svg class="intro__mark" viewBox="200 300 1530 1330">
+    <path d="M215 313H1125V481H421V1618H215Z"/>
+    <path d="M460 895H943L1032 1049H460Z"/>
+    <path d="M563 534H772L935 858H736Z"/>
+    <path d="M860 1091H1052L1148 1280L1509 534H1716L1141 1617Z"/>
+  </svg>
+  <span class="intro__name">Florencia Velazques A.</span>
+</div>
+
+<!-- Fondo con textura de papel -->
+<div class="grain" aria-hidden="true"></div>
 
 <!-- Ícono del monograma FV, reutilizado en toda la página -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -102,6 +117,7 @@
       <span></span><span></span>
     </button>
   </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 </header>
 
 <main id="contenido">
@@ -113,7 +129,7 @@
       <p class="eyebrow reveal">Abogada · Salta, Argentina</p>
       <h1 class="hero__title reveal">
         Tu negocio en regla,<br />
-        <em>tus decisiones</em> con respaldo.
+        <em class="rotator" data-words="tus decisiones|tus impuestos|tu empresa|tu equipo"><span>tus decisiones</span></em><br class="br-mob" /> con respaldo.
       </h1>
       <p class="hero__lead reveal">
         Acompaño a pymes, emprendedores y empleadores con asesoramiento
@@ -133,17 +149,29 @@
       </ul>
     </div>
 
-    <figure class="hero__photo reveal">
-      <div class="arch">
+    <figure class="hero__photo reveal" data-tilt>
+      <div class="frame">
         <img src="images/web/florencia-cuerpo.webp" width="960" height="1280"
              alt="Florencia Velazques Ayarde, abogada, con blazer beige y brazos cruzados" />
+        <span class="frame__shine" aria-hidden="true"></span>
       </div>
+
+      <!-- Sello circular que gira -->
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="seal__ring">
+          <defs><path id="seal-circle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+          <text><textPath href="#seal-circle">ABOGADA TRIBUTARISTA · SALTA · ARGENTINA ·</textPath></text>
+        </svg>
+        <svg class="seal__mark"><use href="#fv"/></svg>
+      </div>
+
       <figcaption class="hero__badge">
-        <svg aria-hidden="true"><use href="#fv"/></svg>
-        <span><strong>Dra. Florencia Velazques Ayarde</strong>Abogada tributarista</span>
+        <span class="hero__dot" aria-hidden="true"></span>
+        <span><strong>Dra. Florencia Velazques Ayarde</strong>Consultas con turno previo</span>
       </figcaption>
     </figure>
   </div>
+
 </section>
 
 <!-- Franja en movimiento (inspirada en el carrusel del sitio anterior) -->
@@ -259,14 +287,61 @@
   </div>
 </section>
 
+<!-- Diagnóstico rápido: elegí tu situación -->
+<section class="section section--tint" id="diagnostico">
+  <div class="wrap">
+    <header class="section__head section__head--center reveal">
+      <p class="eyebrow">Diagnóstico rápido</p>
+      <h2>¿Qué te está <em>pasando</em>?</h2>
+      <p class="section__lead">Elegí la situación que más se parece a la tuya y te digo por dónde empezar.</p>
+    </header>
+
+    <div class="diag reveal">
+      <div class="diag__chips" role="tablist" aria-label="Situaciones frecuentes">
+        <button role="tab" class="chip is-active" data-sit="0" aria-selected="true">Me llegó una intimación</button>
+        <button role="tab" class="chip" data-sit="1" aria-selected="false">Tengo deudas impositivas</button>
+        <button role="tab" class="chip" data-sit="2" aria-selected="false">Vendo online y no sé qué pago</button>
+        <button role="tab" class="chip" data-sit="3" aria-selected="false">Quiero formar una sociedad</button>
+        <button role="tab" class="chip" data-sit="4" aria-selected="false">Tengo un conflicto con un socio</button>
+        <button role="tab" class="chip" data-sit="5" aria-selected="false">Recibí un telegrama laboral</button>
+        <button role="tab" class="chip" data-sit="6" aria-selected="false">Voy a desvincular a alguien</button>
+      </div>
+
+      <article class="diag__card" role="tabpanel" aria-live="polite">
+        <div class="diag__meta">
+          <span class="tag diag__area">Derecho tributario</span>
+          <span class="diag__urg"><b></b><span>Urgencia alta</span></span>
+        </div>
+        <h3 class="diag__title">No dejes correr los plazos.</h3>
+        <p class="diag__text">Las intimaciones de ARCA o de la DGR (Rentas) tienen plazos cortos. Antes de responder o pagar, revisemos si el reclamo es correcto y qué defensa tenés.</p>
+        <a class="btn btn--solid diag__btn" href="https://wa.me/5493876570793" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Consultar esta situación
+        </a>
+        <svg class="diag__watermark" aria-hidden="true"><use href="#fv"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Frase que se pinta al hacer scroll -->
+<section class="statement" aria-label="Filosofía de trabajo">
+  <div class="wrap">
+    <p class="statement__text" data-paint>
+      Es más barato <em>evitar</em> un conflicto que resolverlo. Por eso trabajo para que tu empresa
+      tome decisiones con <em>respaldo</em>, no a ciegas.
+    </p>
+  </div>
+</section>
+
 <!-- Cómo trabajo -->
-<section class="section section--tint">
+<section class="section">
   <div class="wrap">
     <header class="section__head section__head--center reveal">
       <p class="eyebrow">Cómo trabajo</p>
       <h2>De la duda a la <em>estrategia</em>, en tres pasos.</h2>
     </header>
     <ol class="steps">
+      <li class="steps__line" aria-hidden="true"><span></span></li>
       <li class="reveal">
         <span class="steps__n">1</span>
         <h3>Contame tu caso</h3>
@@ -499,6 +574,14 @@
       El contenido de este sitio es informativo y no reemplaza una consulta profesional.</p>
   </div>
 </footer>
+
+<!-- Volver arriba, con anillo de progreso -->
+<button class="to-top" aria-label="Volver arriba">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="to-top__track" cx="24" cy="24" r="21"/><circle class="to-top__ring" cx="24" cy="24" r="21"/><path d="M24 31V17m-6 6 6-6 6 6"/></svg>
+</button>
+
+<!-- Aviso flotante -->
+<div class="toast" role="status" aria-live="polite"></div>
 
 <!-- Botón flotante de WhatsApp -->
 <a class="wa-float" href="https://wa.me/5493876570793" data-wa="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">

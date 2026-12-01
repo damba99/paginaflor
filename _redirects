@@ -13,3 +13,8 @@
 /blog.html                             /#recursos      301
 /contacto.html                         /#contacto      301
 /indexo.html                           /               301
+
+# Dominio anterior → dominio nuevo (funciona si el dominio viejo queda agregado en Netlify como alias)
+https://abogadaflorenciavelazques.com.ar/*      https://abgflorencia.com.ar/:splat  301!
+https://www.abogadaflorenciavelazques.com.ar/*  https://abgflorencia.com.ar/:splat  301!
+https://www.abgflorencia.com.ar/*               https://abgflorencia.com.ar/:splat  301!

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abogadaflorenciavelazques.com.ar/sitemap.xml
+Sitemap: https://abgflorencia.com.ar/sitemap.xml
