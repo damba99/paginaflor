@@ -507,7 +507,7 @@ details summary::-webkit-details-marker { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .ticker__track { animation: none; }
+  .ticker__track { animation-duration: 55s; } /* sigue moviéndose, más lento, aunque el sistema tenga las animaciones desactivadas */
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn:hover, .pillar:hover, .reel:hover { transform: none; }
 }
