@@ -1,0 +1,15 @@
+# Redirecciones de las páginas del sitio anterior a las secciones de la página nueva (Netlify)
+/servicio_derecho_tributario.html      /#tributario    301
+/servicio_derecho_civil.html           /#areas         301
+/servicio_derecho_civilo.html          /#areas         301
+/servicio_derecho_familia.html         /#areas         301
+/servicio_derecho_administrativo.html  /#areas         301
+/servicio_derecho_previsional.html     /#areas         301
+/servicio_marcas_y_patentes.html       /#areas         301
+/servicio_extrajudiciales.html         /#areas         301
+/servicios.html                        /#areas         301
+/nosotros.html                         /#sobre-mi      301
+/nosotross.html                        /#sobre-mi      301
+/blog.html                             /#recursos      301
+/contacto.html                         /#contacto      301
+/indexo.html                           /               301

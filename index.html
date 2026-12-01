@@ -1,685 +1,516 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Florencia velazques A. Abogada | Estudio Jurídico</title>
-  <link rel="icon" type="image/png" href="images/logos/fv_verde1.png">
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles/styles.css"/>
-  <link rel="stylesheet" href="/styles/navbar-services.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-  <style>
-    :root {
-      --bg: #121414;
-      --surface: #1a1c1c;
-      --surface-2: #282a2a;
-      --text: #e2e2e2;
-      --text-muted: #8a8d8d;
-      --accent: #bbccab;
-      --accent-strong: #dac769;
-      --max: 1260px;
-    }
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Florencia Velazques A. | Abogada tributarista en Salta · Pymes y empresas</title>
+  <meta name="description" content="Abogada en Salta especializada en derecho tributario, societario y laboral para pymes, emprendedores y empleadores. Defensa ante ARCA y Rentas, sociedades y prevención laboral. Consultas por WhatsApp." />
+  <link rel="canonical" href="https://abogadaflorenciavelazques.com.ar/" />
+  <meta name="theme-color" content="#F6F3EC" />
 
-    .landing-hero {
-      position: relative;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Florencia Velazques A. · Abogada" />
+  <meta property="og:title" content="Florencia Velazques A. | Abogada tributarista para pymes" />
+  <meta property="og:description" content="Derecho tributario, societario y laboral para pymes, emprendedores y empleadores en Salta." />
+  <meta property="og:url" content="https://abogadaflorenciavelazques.com.ar/" />
+  <meta property="og:image" content="https://abogadaflorenciavelazques.com.ar/images/web/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-    .landing-hero-bg {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-    }
+  <link rel="icon" type="image/svg+xml" href="images/logos/favicon.svg" />
+  <link rel="icon" type="image/png" href="images/logos/fv_verde1.png" />
 
-.landing-hero-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top; /* Asegura que la parte superior de la imagen siempre sea visible */
-  filter: grayscale(0%) opacity(0.4);
-}
-@media (max-width: 768px) {
-   .landing-hero-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: grayscale(0%) opacity(0.4);
-    }
-    .landing-hero-bg {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-    }}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/web/florencia-cuerpo.webp" />
+  <link rel="stylesheet" href="styles/site.css" />
 
-    .landing-hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to bottom, rgba(18, 20, 20, 0.6), rgba(18, 20, 20, 0.8));
-    }
-
-    .landing-hero-content {
-    padding-bottom: 40vh;
-      position: relative;
-      z-index: 10;
-      text-align: center;
-      padding: 0 2rem;
-      max-width: 64rem;
-    }
-
-    .landing-hero-logo {
-      margin-bottom: 3rem;
-      display: flex;
-      justify-content: center;
-    }
-
-    .landing-logo-img {
-      height: 20rem;
-      width: auto;
-      object-fit: contain;
-    }
-
-    @media (max-width: 768px) {
-  .landing-logo-img {
-    min-height: 30vh;
-    width: auto;
-    object-fit: contain;
+  <!-- Datos estructurados para Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Estudio Jurídico Integral Velazques Ayarde",
+    "alternateName": "Florencia Velazques A. · Abogada",
+    "url": "https://abogadaflorenciavelazques.com.ar/",
+    "image": "https://abogadaflorenciavelazques.com.ar/images/web/og-image.jpg",
+    "telephone": "+5493876570793",
+    "email": "abogadaflorenciavelazques@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Barrio Mirasoles, Manzana 498 A, casa 15",
+      "addressLocality": "Salta",
+      "addressRegion": "Salta",
+      "addressCountry": "AR"
+    },
+    "areaServed": "Salta, Argentina",
+    "knowsAbout": ["Derecho tributario", "Derecho societario", "Derecho laboral para empleadores"],
+    "founder": { "@type": "Person", "name": "Florencia Velazques Ayarde", "jobTitle": "Abogada" },
+    "sameAs": [
+      "https://www.instagram.com/abg.florencia/",
+      "https://www.facebook.com/profile.php?id=61558880305161"
+    ]
   }
-}
+  </script>
 
-    .landing-hero-title {
-      font-family: 'Manrope', sans-serif;
-      font-weight: 800;
-      font-size: clamp(2.5rem, 5vw, 5rem);
-      color: var(--text);
-      margin-bottom: 2rem;
-      line-height: 0.9;
-      letter-spacing: -0.02em;
-    }
-
-    .landing-hero-subtitle {
-      font-family: 'Inter', sans-serif;
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      color: var(--text-muted);
-      max-width: 32rem;
-      margin: 0 auto;
-      font-weight: 300;
-      line-height: 1.4;
-    }
-
-    .landing-hero-divider {
-      margin-top: 3rem;
-      display: flex;
-      justify-content: center;
-    }
-
-    .landing-hero-divider::before {
-      content: '';
-      width: 1px;
-      height: 6rem;
-      background: linear-gradient(to bottom, var(--accent), transparent);
-    }
-
-    .landing-services {
-      padding: 5rem 0;
-      background: var(--bg);
-      overflow: hidden;
-    }
-
-    .landing-services-container {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 2rem;
-    }
-
-    .services-carousel {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-    }
-
-    .carousel-container {
-      overflow: hidden;
-      width: 100%;
-    }
-
-    .carousel-track {
-      display: flex;
-      width: calc(250px * 14); /* 7 originales + 7 duplicados */
-      animation: slide-right 30s linear infinite;
-    }
-
-    .service-item {
-      width: 250px;
-      flex-shrink: 0;
-      background: linear-gradient(135deg, var(--surface), var(--surface-2));
-      border: 1px solid rgba(136, 143, 134, 0.3);
-      border-radius: 0.75rem;
-      padding: 1.5rem;
-      margin: 0 1rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
-      cursor: pointer;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-    }
-
-    .service-item:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
-      border-color: var(--accent);
-    }
-
-    .service-item a {
-      text-decoration: none;
-      color: inherit;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.5rem;
-      height: 100%;
-      justify-content: center;
-    }
-
-    .service-icon {
-      font-size: 3rem;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-    }
-
-    .service-title {
-      font-family: 'Manrope', sans-serif;
-      font-weight: 700;
-      font-size: 1.125rem;
-      color: var(--text);
-      margin: 0;
-      line-height: 1.2;
-    }
-
-    .service-desc {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.875rem;
-      color: var(--text-muted);
-      margin: 0;
-      line-height: 1.3;
-    }
-
-    @keyframes slide-right {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); } /* Mueve la mitad para loop infinito */
-    }
-
-    .landing-about {
-      padding: 5rem 0;
-      background: var(--surface);
-    }
-
-    .landing-about-container {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 2rem;
-    }
-
-    .landing-about-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
-
-    .landing-about-text {
-      order: 2;
-    }
-
-    .landing-about-tag {
-      font-family: 'Inter', sans-serif;
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      margin-bottom: 2rem;
-      display: block;
-    }
-
-    .landing-about-quote {
-      font-family: 'Manrope', sans-serif;
-      font-weight: 800;
-      font-size: clamp(1.5rem, 3vw, 2.5rem);
-      color: var(--text);
-      line-height: 1.1;
-      letter-spacing: -0.01em;
-      margin: 0;
-    }
-
-    .landing-about-desc {
-      order: 1;
-      padding-left: 0;
-      border-left: none;
-    }
-
-    .landing-about-para {
-      color: var(--text-muted);
-      font-family: 'Inter', sans-serif;
-      font-size: 1.125rem;
-      line-height: 1.4;
-      font-weight: 300;
-      margin-bottom: 2rem;
-    }
-
-    .landing-about-accent {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .landing-accent-line {
-      width: 3rem;
-      height: 1px;
-      background: var(--accent);
-    }
-
-    .landing-accent-text {
-      font-family: 'Manrope', sans-serif;
-      font-weight: 700;
-      color: var(--text);
-      font-size: 0.875rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    @media (min-width: 768px) {
-      .landing-about-grid {
-        grid-template-columns: 3fr 2fr;
-        gap: 4rem;
-      }
-
-      .landing-about-text {
-        order: 1;
-      }
-
-      .landing-about-desc {
-        order: 2;
-        padding-left: 2rem;
-        border-left: 1px solid rgba(136, 143, 134, 0.3);
-      }
-    }
-      .landing-logo-img {
-        
-        height: 50vh;
-      }
-    @media (max-width: 768px) {
-      .landing-hero {
-        height: auto;
-        min-height: 100vh;
-        padding: 2rem 0;
-      }
-
-      .landing-hero-logo {
-        margin-bottom: 2rem;
-      }
-
-      .landing-logo-img {
-        height: 6rem;
-      }
-
-      .landing-hero-title {
-        font-size: clamp(2rem, 8vw, 3rem);
-        margin-bottom: 1.5rem;
-      }
-
-      .landing-hero-subtitle {
-        font-size: 1rem;
-      }
-
-      .landing-hero-divider {
-        margin-top: 2rem;
-      }
-
-      .landing-hero-divider::before {
-        height: 4rem;
-      }
-
-      .landing-services {
-        padding: 3rem 0;
-      }
-
-      .carousel-track {
-        width: calc(200px * 14);
-      }
-
-      .service-item {
-        width: 200px;
-        margin: 0 0.5rem;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-        padding: 1rem;
-      }
-
-      .service-icon {
-        font-size: 2rem;
-      }
-
-      .service-title {
-        font-size: 1rem;
-      }
-
-      .service-desc {
-        font-size: 0.75rem;
-      }
-
-      .landing-about {
-        padding: 3rem 0;
-      }
-
-      .landing-about-grid {
-        gap: 2rem;
-      }
-
-      .landing-about-quote {
-        font-size: clamp(1.25rem, 5vw, 2rem);
-      }
-    }
-  </style>
+  <!-- Google Analytics (mismo ID que usaba el sitio anterior) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CFF88H186Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CFF88H186Z');
+  </script>
+  <script defer src="scripts/site.js"></script>
 </head>
-<body class="page-body">
-<nav class="navbar">
-  <div class="navbar-container">
-    <img class="navbar-logo" src="/images/logos/fv_verde1.png"/>
+<body>
 
-    <button class="navbar-toggler" type="button" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"><i class="fas fa-bars" aria-hidden="true"></i></span>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- Ícono del monograma FV, reutilizado en toda la página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fv" viewBox="200 300 1530 1330">
+    <path d="M215 313H1125V481H421V1618H215Z"/>
+    <path d="M460 895H943L1032 1049H460Z"/>
+    <path d="M563 534H772L935 858H736Z"/>
+    <path d="M860 1091H1052L1148 1280L1509 534H1716L1141 1617Z"/>
+  </symbol>
+</svg>
+
+<!-- ============ NAVEGACIÓN ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="brand" aria-label="Florencia Velazques A., ir al inicio">
+      <svg class="brand__mark" aria-hidden="true"><use href="#fv"/></svg>
+      <span class="brand__text">
+        <span class="brand__name">Florencia Velazques A.</span>
+        <span class="brand__role">Abogada</span>
+      </span>
+    </a>
+
+    <nav class="nav__menu" id="menu" aria-label="Principal">
+      <a href="#areas">Áreas de práctica</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto" class="btn btn--sm btn--solid nav__cta" data-wa="nav">Consultar</a>
+    </nav>
+
+    <button class="nav__toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <span></span><span></span>
     </button>
+  </div>
+</header>
 
-    <div class="navbar-menu">
-      <a class="nav-link nav-link-active" href="index.html">Inicio</a>
-      <details class="nav-services">
-        <summary class="nav-link">Servicios</summary>
-        <div class="nav-services-menu">
-          <a href="/servicio_derecho_civil.html">Derecho Civil</a>
-          <a href="/servicio_derecho_familia.html">Derecho de Familia</a>
-          <a href="/servicio_derecho_administrativo.html">Derecho Administrativo</a>
-          <a href="/servicio_derecho_previsional.html">Derecho Previsional</a>
-          <a href="/servicio_marcas_y_patentes.html">Marcas y Patentes</a>
-          <a href="/servicio_extrajudiciales.html">Gestiones Extrajudiciales</a>
-          <a href="/servicio_derecho_tributario.html">Derecho Tributario</a>
+<main id="contenido">
+
+<!-- ============ 1. INICIO ============ -->
+<section class="hero" id="inicio">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">Abogada · Salta, Argentina</p>
+      <h1 class="hero__title reveal">
+        Tu negocio en regla,<br />
+        <em>tus decisiones</em> con respaldo.
+      </h1>
+      <p class="hero__lead reveal">
+        Acompaño a pymes, emprendedores y empleadores con asesoramiento
+        <strong>tributario</strong>, <strong>societario</strong> y <strong>laboral</strong>:
+        claro, preventivo y sin vueltas.
+      </p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--solid" href="https://wa.me/5493876570793" data-wa="hero" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Escribime por WhatsApp
+        </a>
+        <a class="btn btn--ghost" href="#areas">Ver áreas de práctica</a>
+      </div>
+      <ul class="hero__facts reveal" aria-label="Datos destacados">
+        <li><span>Especialidad</span>Derecho tributario</li>
+        <li><span>Para</span>Pymes y empresas</li>
+        <li><span>Atención</span>Con turno previo</li>
+      </ul>
+    </div>
+
+    <figure class="hero__photo reveal">
+      <div class="arch">
+        <img src="images/web/florencia-cuerpo.webp" width="960" height="1280"
+             alt="Florencia Velazques Ayarde, abogada, con blazer beige y brazos cruzados" />
+      </div>
+      <figcaption class="hero__badge">
+        <svg aria-hidden="true"><use href="#fv"/></svg>
+        <span><strong>Dra. Florencia Velazques Ayarde</strong>Abogada tributarista</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Franja en movimiento (inspirada en el carrusel del sitio anterior) -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Defensa ante ARCA</span><i>✦</i><span><em>Monotributo</em></span><i>✦</i>
+    <span>Planificación fiscal</span><i>✦</i><span><em>Constitución de sociedades</em></span><i>✦</i>
+    <span>Rentas de Salta</span><i>✦</i><span><em>Contratos laborales</em></span><i>✦</i>
+    <span>Planes de pago</span><i>✦</i><span><em>Prevención de juicios</em></span><i>✦</i>
+    <span>Defensa ante ARCA</span><i>✦</i><span><em>Monotributo</em></span><i>✦</i>
+    <span>Planificación fiscal</span><i>✦</i><span><em>Constitución de sociedades</em></span><i>✦</i>
+    <span>Rentas de Salta</span><i>✦</i><span><em>Contratos laborales</em></span><i>✦</i>
+    <span>Planes de pago</span><i>✦</i><span><em>Prevención de juicios</em></span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ 2. ÁREAS DE PRÁCTICA ============ -->
+<section class="section" id="areas">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">Áreas de práctica</p>
+      <h2>Tres pilares para que tu empresa <em>crezca tranquila</em>.</h2>
+      <p class="section__lead">El foco está puesto donde más lo necesita un negocio: impuestos, estructura y equipo de trabajo.</p>
+    </header>
+
+    <div class="pillars">
+      <!-- Destacado: Tributario -->
+      <article class="pillar pillar--main reveal" id="tributario">
+        <div class="pillar__top">
+          <span class="pillar__num">01</span>
+          <span class="tag tag--light">Especialidad principal</span>
         </div>
-      </details>
-      <a class="nav-link" href="nosotros.html">Quienes somos</a>
-      <a class="nav-link" href="contacto.html">Contacto</a>
-    </div>
-  </div>
-</nav>
-<main>
-<!-- Hero Section -->
-<section class="landing-hero">
-<div class="landing-hero-bg">
-<img alt="Statue of Justice" class="landing-hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFGSkQeGKF2ul0dWxR9zvYFAlbc8VkhBQJVVlSXrKtRyFsxm2opZl9h6p8UlJidNKDok4NHRo_-uIQUk6s8uieeBq80OTrIo6yQEbpo6BKhsi4mv3wiuPrQ6ySCuy51kM4Lqk7uTZTTsc486HtKd2RlmmDt2fTd9qWE6MeI367P2RxkDA0YMdzzkUpaiRQkqJyhJ4venbP1bBKMgDWxtxra09THQ68D5rb4B_2yAkFu0qkJAlmEuxH1kk9YLNLXkG9LVHxmMUDK6IX"/>
-<div class="landing-hero-overlay"></div>
-</div>
-<div class="landing-hero-content">
-<h1 class="landing-hero-title">
-                     
+        <h3>Derecho <em>tributario</em></h3>
+        <p class="pillar__desc">
+          Te defiendo frente a ARCA (ex AFIP) y Rentas de la Provincia, y te ayudo a ordenar tu
+          situación fiscal antes de que se convierta en un problema.
+        </p>
+        <ul class="checks">
+          <li>Respuesta a intimaciones, inspecciones y determinaciones de deuda</li>
+          <li>Recursos administrativos y juicios de ejecución fiscal</li>
+          <li>Planificación fiscal lícita y cumplimiento normativo</li>
+          <li>Regularización de deudas y planes de facilidades de pago</li>
+          <li>Monotributo, autónomos y recategorizaciones</li>
+        </ul>
+        <div class="callout">
+          <strong>¿Te llegó una intimación?</strong>
+          <span>Los plazos para responder son cortos. Consultame antes de contestar o pagar.</span>
+        </div>
+        <a class="btn btn--light" href="https://wa.me/5493876570793" data-wa="area" data-area="Derecho tributario" target="_blank" rel="noopener">Consultar por tributario →</a>
+        <svg class="pillar__watermark" aria-hidden="true"><use href="#fv"/></svg>
+      </article>
 
-    
-                </h1>
-<p class="landing-hero-subtitle">
-                    Estudio Jurídico Integral especializado en soluciones precisas para un mundo complejo.
-                </p>
-<div class="landing-hero-logo">
-<img alt="Studio Logo" class="landing-logo-img" src="images/marca.png"/>
-</div>
-</section>
-<!-- Services Preview Section (Carrusel Horizontal) -->
-<section class="landing-services">
-<div class="landing-services-container">
-<div class="services-carousel">
-  <div class="carousel-container">
-    <div class="carousel-track">
-      <div class="service-item" data-service="civil">
-        <a href="/servicio_derecho_civil.html">
-          <span class="material-symbols-outlined service-icon">gavel</span>
-          <h3 class="service-title">Derecho Civil</h3>
-          <p class="service-desc">Contratos, responsabilidad civil y litigios enfocados en la protección de sus derechos.</p>
-        </a>
+      <article class="pillar reveal" id="societario">
+        <div class="pillar__top"><span class="pillar__num">02</span></div>
+        <h3>Derecho <em>societario</em></h3>
+        <p class="pillar__desc">La estructura correcta desde el inicio evita conflictos entre socios y protege tu patrimonio.</p>
+        <ul class="checks">
+          <li>Elección del tipo societario: SAS, SRL o SA</li>
+          <li>Constitución, estatutos y acuerdos de socios</li>
+          <li>Actas, asambleas y reformas</li>
+          <li>Ingreso y salida de socios</li>
+        </ul>
+        <a class="link-arrow" href="https://wa.me/5493876570793" data-wa="area" data-area="Derecho societario" target="_blank" rel="noopener">Consultar por societario</a>
+      </article>
+
+      <article class="pillar reveal" id="laboral">
+        <div class="pillar__top"><span class="pillar__num">03</span><span class="tag">Para empleadores</span></div>
+        <h3>Derecho <em>laboral</em></h3>
+        <p class="pillar__desc">Asesoramiento desde la perspectiva del empleador para prevenir reclamos y actuar bien cuando aparecen.</p>
+        <ul class="checks">
+          <li>Registración y contratos de trabajo</li>
+          <li>Sanciones, despidos y desvinculaciones</li>
+          <li>Respuesta a intimaciones y telegramas</li>
+          <li>Audiencias de conciliación y defensa en juicio</li>
+        </ul>
+        <a class="link-arrow" href="https://wa.me/5493876570793" data-wa="area" data-area="Derecho laboral (empleadores)" target="_blank" rel="noopener">Consultar por laboral</a>
+      </article>
+    </div>
+
+    <!-- Otras áreas, en segundo plano -->
+    <div class="others reveal">
+      <div class="others__intro">
+        <h3>Otras áreas</h3>
+        <p>También te puedo acompañar en:</p>
       </div>
-      <div class="service-item" data-service="familia">
-        <a href="/servicio_derecho_familia.html">
-          <span class="material-symbols-outlined service-icon">family_restroom</span>
-          <h3 class="service-title">Derecho de Familia</h3>
-          <p class="service-desc">Resolución de conflictos familiares con sensibilidad y discreción.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="administrativo">
-        <a href="/servicio_derecho_administrativo.html">
-          <span class="material-symbols-outlined service-icon">account_balance</span>
-          <h3 class="service-title">Derecho Administrativo</h3>
-          <p class="service-desc">Gestión y cumplimiento normativo ante organismos públicos.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="previsional">
-        <a href="/servicio_derecho_previsional.html">
-          <span class="material-symbols-outlined service-icon">elderly</span>
-          <h3 class="service-title">Derecho Previsional</h3>
-          <p class="service-desc">Jubilaciones y pensiones con enfoque estratégico y seguro.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="marcas">
-        <a href="/servicio_marcas_y_patentes.html">
-          <span class="material-symbols-outlined service-icon">verified</span>
-          <h3 class="service-title">Marcas y Patentes</h3>
-          <p class="service-desc">Protección de su propiedad intelectual y activos estratégicos.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="tributario">
-        <a href="/servicio_derecho_tributario.html">
-          <span class="material-symbols-outlined service-icon">payments</span>
-          <h3 class="service-title">Derecho Tributario</h3>
-          <p class="service-desc">Optimización fiscal y defensa ante organismos recaudadores.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="extrajudiciales">
-        <a href="/servicio_extrajudiciales.html">
-          <span class="material-symbols-outlined service-icon">handshake</span>
-          <h3 class="service-title">Gestiones Extrajudiciales</h3>
-          <p class="service-desc">Mediación y negociación estratégica para resolver conflictos sin recurrir a instancias judiciales.</p>
-        </a>
-      </div>
-      <!-- Duplicados para infinito -->
-      <div class="service-item" data-service="civil">
-        <a href="/servicio_derecho_civil.html">
-          <span class="material-symbols-outlined service-icon">gavel</span>
-          <h3 class="service-title">Derecho Civil</h3>
-          <p class="service-desc">Contratos, responsabilidad civil y litigios enfocados en la protección de sus derechos.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="familia">
-        <a href="/servicio_derecho_familia.html">
-          <span class="material-symbols-outlined service-icon">family_restroom</span>
-          <h3 class="service-title">Derecho de Familia</h3>
-          <p class="service-desc">Resolución de conflictos familiares con sensibilidad y discreción.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="administrativo">
-        <a href="/servicio_derecho_administrativo.html">
-          <span class="material-symbols-outlined service-icon">account_balance</span>
-          <h3 class="service-title">Derecho Administrativo</h3>
-          <p class="service-desc">Gestión y cumplimiento normativo ante organismos públicos.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="previsional">
-        <a href="/servicio_derecho_previsional.html">
-          <span class="material-symbols-outlined service-icon">elderly</span>
-          <h3 class="service-title">Derecho Previsional</h3>
-          <p class="service-desc">Jubilaciones y pensiones con enfoque estratégico y seguro.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="marcas">
-        <a href="/servicio_marcas_y_patentes.html">
-          <span class="material-symbols-outlined service-icon">verified</span>
-          <h3 class="service-title">Marcas y Patentes</h3>
-          <p class="service-desc">Protección de su propiedad intelectual y activos estratégicos.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="tributario">
-        <a href="/servicio_derecho_tributario.html">
-          <span class="material-symbols-outlined service-icon">payments</span>
-          <h3 class="service-title">Derecho Tributario</h3>
-          <p class="service-desc">Optimización fiscal y defensa ante organismos recaudadores.</p>
-        </a>
-      </div>
-      <div class="service-item" data-service="extrajudiciales">
-        <a href="/servicio_extrajudiciales.html">
-          <span class="material-symbols-outlined service-icon">handshake</span>
-          <h3 class="service-title">Gestiones Extrajudiciales</h3>
-          <p class="service-desc">Mediación y negociación estratégica para resolver conflictos sin recurrir a instancias judiciales.</p>
-        </a>
+      <div class="others__list">
+        <details>
+          <summary>Derecho civil</summary>
+          <p>Contratos, locaciones y desalojos, sucesiones, daños y perjuicios y derechos reales.</p>
+        </details>
+        <details>
+          <summary>Derecho de familia</summary>
+          <p>Cuota alimentaria, régimen de comunicación, cuidado personal, divorcios y cambio de apellido.</p>
+        </details>
+        <details>
+          <summary>Derecho administrativo y amparos</summary>
+          <p>Recursos ante organismos públicos, sanciones y multas, habilitaciones y acciones de amparo.</p>
+        </details>
+        <details>
+          <summary>Derecho previsional</summary>
+          <p>Jubilaciones, pensiones, reajustes de haberes y trámites ante ANSES.</p>
+        </details>
+        <details>
+          <summary>Marcas y patentes</summary>
+          <p>Búsqueda, registro y defensa de marcas ante el INPI.</p>
+        </details>
+        <details>
+          <summary>Gestiones extrajudiciales</summary>
+          <p>Cartas documento, negociación y mediación para resolver conflictos sin llegar a juicio.</p>
+        </details>
       </div>
     </div>
   </div>
-</div>
-</div>
 </section>
-<!-- About Snippet -->
-<section class="landing-about">
-<div class="landing-about-container">
-<div class="landing-about-grid">
-<div class="landing-about-text">
-<span class="landing-about-tag">Nuestra Filosofía</span>
-<blockquote class="landing-about-quote">
-                        "Entendemos el derecho no solo como un conjunto de normas, sino como una herramienta para <span class="text-accent">restaurar el equilibrio</span> y proyectar seguridad en el futuro de nuestros representados."
-                    </blockquote>
-</div>
-<div class="landing-about-desc">
-<p class="landing-about-para">
-                        En Florencia velazques A. Abogada, cada caso es tratado como una pieza única. Nuestra práctica se basa en la artesanía legal: dedicación absoluta, atención al detalle y una ética inquebrantable que define nuestra trayectoria en el sector.
-                    </p>
-<div class="landing-about-accent">
-<div class="landing-accent-line"></div>
-<span class="landing-accent-text">EST. JURÍDICO velazques</span>
-</div>
-</div>
-</div>
-</div>
+
+<!-- Cómo trabajo -->
+<section class="section section--tint">
+  <div class="wrap">
+    <header class="section__head section__head--center reveal">
+      <p class="eyebrow">Cómo trabajo</p>
+      <h2>De la duda a la <em>estrategia</em>, en tres pasos.</h2>
+    </header>
+    <ol class="steps">
+      <li class="reveal">
+        <span class="steps__n">1</span>
+        <h3>Contame tu caso</h3>
+        <p>Me escribís por WhatsApp o por el formulario y coordinamos una consulta.</p>
+      </li>
+      <li class="reveal">
+        <span class="steps__n">2</span>
+        <h3>Diagnóstico claro</h3>
+        <p>Analizo la documentación y te explico tu situación real, sin tecnicismos.</p>
+      </li>
+      <li class="reveal">
+        <span class="steps__n">3</span>
+        <h3>Plan de acción</h3>
+        <p>Definimos juntos la estrategia y te acompaño en cada paso hasta resolverlo.</p>
+      </li>
+    </ol>
+  </div>
 </section>
-</main>
-<!-- Footer -->
-<footer class="footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
+
+<!-- ============ 3. SOBRE MÍ ============ -->
+<section class="section" id="sobre-mi">
+  <div class="wrap about">
+    <figure class="about__photo reveal">
+      <img src="images/web/florencia-estudio.webp" width="960" height="1280" loading="lazy"
+           alt="Florencia Velazques Ayarde trabajando en su estudio, con sus diplomas en la pared" />
+    </figure>
+    <div class="about__copy">
+      <p class="eyebrow reveal">Sobre mí</p>
+      <h2 class="reveal">Hola, soy <em>Florencia</em>.</h2>
+      <p class="reveal">
+        Soy abogada y me especializo en derecho tributario. Trabajo junto a pymes, emprendedores y
+        empleadores que quieren tomar decisiones con seguridad jurídica, no a ciegas.
+      </p>
+      <p class="reveal">
+        Creo que el derecho tiene que ser una herramienta para <strong>restaurar el equilibrio y proyectar
+        seguridad en el futuro</strong>. Por eso explico cada caso con palabras simples y priorizo
+        la prevención: es más barato evitar un conflicto que resolverlo.
+      </p>
+      <blockquote class="quote reveal">
+        “El contador te ordena. <em>La abogada tributarista te respalda.</em>”
+      </blockquote>
+
+      <ul class="values reveal">
+        <li><strong>Rigor técnico</strong><span>Estudio cada caso a fondo, con actualización constante.</span></li>
+        <li><strong>Confidencialidad</strong><span>Tu información y la de tu empresa, siempre protegidas.</span></li>
+        <li><strong>Cercanía</strong><span>Respuestas claras y acompañamiento real en cada etapa.</span></li>
+      </ul>
+
+      <dl class="cv reveal">
+        <div><dt>Formación</dt><dd>Abogada · Universidad Católica de Salta</dd></div>
+        <div><dt>Especialidad</dt><dd>Derecho tributario</dd></div>
+        <div><dt>Estudio</dt><dd>Estudio Jurídico Integral Velazques Ayarde</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. RECURSOS ============ -->
+<section class="section section--sand" id="recursos">
+  <div class="wrap">
+    <header class="section__head section__head--split reveal">
       <div>
-        <h4 class="footer-title">Contacto</h4>
-        <div class="footer-contact-list">
-          <a href="tel:+5493876570793" class="footer-link"><span class="material-symbols-outlined">call</span><span>+54 9 387 657 0793</span></a>
-          <a href="mailto:abogadaflorenciavelazques@gmail.com" class="footer-link"><span class="material-symbols-outlined">mail</span><span>abogadaflorenciavelazques@gmail.com</span></a>
-          <a href="https://wa.me/5493876570793" target="_blank" class="footer-link"><span class="material-symbols-outlined">chat</span><span>WhatsApp</span></a>
-          <div class="footer-item"><span class="material-symbols-outlined">schedule</span><span>Atención con turno previo</span></div>
-        </div>
+        <p class="eyebrow">Recursos</p>
+        <h2>Derecho explicado <em>en simple</em>.</h2>
       </div>
-      <div class="footer-center">
-        <img class="footer-logo" src="images/sera_justicia-07.png"/>
-        <div class="footer-social-icons">
-          <a href="tel:+5493876570793" class="social-icon"><i class="fa-solid fa-phone"></i></a>
-          <a href="https://www.instagram.com/abg.florencia/" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.facebook.com/profile.php?id=61558880305161" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
-          <a href="https://wa.me/5493876570793" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
-          <a href="mailto:abogadaflorenciavelazques@gmail.com" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
-          <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
-        </div>
-      </div>
-      <div class="footer-location">
-        <h4 class="footer-title">Ubicación</h4>
-        <a href="https://maps.app.goo.gl/goGy7ivc9SQD79vU8" target="_blank" class="footer-address">Barrio Mirasoles Manzana 498 A<br>casa 15, Ciudad de Salta</a>
-        <p class="footer-company">Estudio Jurídico Integral<br>Velazques Ayarde</p>
+      <a class="btn btn--ghost" href="https://www.instagram.com/abg.florencia/" target="_blank" rel="noopener" data-track="instagram">
+        <svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg> Seguime en Instagram
+      </a>
+    </header>
+
+    <!-- Videos seleccionados de Instagram: para cambiarlos, editar href y texto de cada tarjeta -->
+    <div class="reels" role="list">
+      <a class="reel reel--sage" role="listitem" href="https://www.instagram.com/reel/DgGmEGVBhmq/" target="_blank" rel="noopener">
+        <span class="reel__tag">Tributario</span>
+        <span class="reel__text"><b>Evadir</b> <em>no es lo mismo…</em></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+      <a class="reel reel--cream" role="listitem" href="https://www.instagram.com/reel/Df8bb9mB3jL/" target="_blank" rel="noopener">
+        <span class="reel__tag">Emprendedores</span>
+        <span class="reel__text"><b>Si cobrás por billetera virtual</b> <em>ARCA puede ver tus movimientos</em></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+      <a class="reel reel--ink" role="listitem" href="https://www.instagram.com/reel/DflQIcUtZkw/" target="_blank" rel="noopener">
+        <span class="reel__tag">Societario</span>
+        <span class="reel__text"><b>¿Constituir una sociedad</b> <em>con familia o amigos?</em></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+      <a class="reel reel--sand" role="listitem" href="https://www.instagram.com/reel/DfVvVGuPgoW/" target="_blank" rel="noopener">
+        <span class="reel__tag">Emprendedores</span>
+        <span class="reel__text"><em>Si vendés por Instagram</em> <b>tenés obligaciones tributarias</b></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+      <a class="reel reel--sage" role="listitem" href="https://www.instagram.com/reel/DfQe3rAJLBg/" target="_blank" rel="noopener">
+        <span class="reel__tag">Pymes</span>
+        <span class="reel__text"><b>El IVA no es un gasto</b> <em>bien manejado, es plata a tu favor</em></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+      <a class="reel reel--cream" role="listitem" href="https://www.instagram.com/reel/De0SmZlhENX/" target="_blank" rel="noopener">
+        <span class="reel__tag">Tributario</span>
+        <span class="reel__text"><b>El contador te ordena.</b> <em>La abogada tributarista te respalda.</em></span>
+        <span class="reel__play" aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div class="faq">
+      <header class="faq__head reveal">
+        <h3>Preguntas <em>frecuentes</em></h3>
+        <p>Respuestas generales y orientativas. Cada caso necesita un análisis propio.</p>
+      </header>
+      <div class="faq__list">
+        <details class="reveal">
+          <summary>Recibí una intimación de ARCA o de Rentas. ¿Qué hago?</summary>
+          <p>No la ignores: los plazos para responder suelen ser cortos. Antes de contestar o pagar, conviene revisar si el reclamo es correcto y qué alternativas tenés. Una buena primera respuesta puede cambiar todo el resultado.</p>
+        </details>
+        <details class="reveal">
+          <summary>Tengo deudas impositivas. ¿Puedo regularizarlas?</summary>
+          <p>En general sí. Existen planes de facilidades de pago y, según el caso, otras herramientas de defensa. Lo importante es analizar la deuda antes de adherir a cualquier plan, para no reconocer montos que podrían discutirse.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Qué diferencia hay entre mi contador y una abogada tributarista?</summary>
+          <p>Se complementan. El contador lleva tus números y presentaciones; la abogada tributarista interpreta la normativa, planifica con seguridad jurídica y te defiende cuando hay un conflicto con el fisco.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Qué tipo de sociedad me conviene: SAS, SRL o SA?</summary>
+          <p>Depende de cuántos socios sean, el tamaño del proyecto, si van a sumar inversores y cuánto control quieren mantener. Lo vemos juntos según tu caso para elegir la estructura más simple que te proteja.</p>
+        </details>
+        <details class="reveal">
+          <summary>Soy empleador. ¿Cómo prevengo un juicio laboral?</summary>
+          <p>La mejor defensa es la prevención: registrar correctamente a cada trabajador, documentar sanciones y acuerdos, y pedir asesoramiento antes de desvincular a alguien o responder un telegrama.</p>
+        </details>
       </div>
     </div>
   </div>
-  <div class="footer-bottom"><p class="footer-copyright">© 2025 Estudio Jurídico Integral Velazques Ayarde. Todos los derechos reservados.</p></div>
+</section>
+
+<!-- ============ 5. CONTACTO ============ -->
+<section class="section section--deep" id="contacto">
+  <div class="wrap contact">
+    <div class="contact__info">
+      <p class="eyebrow eyebrow--light reveal">Contacto</p>
+      <h2 class="reveal">¿Hablamos de <em>tu caso</em>?</h2>
+      <p class="reveal">La forma más rápida es WhatsApp. Si preferís, dejame tus datos y te respondo a la brevedad.</p>
+
+      <a class="wa-card reveal" href="https://wa.me/5493876570793" data-wa="contacto" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span><small>WhatsApp</small>+54 9 387 657 0793</span>
+        <b aria-hidden="true">→</b>
+      </a>
+
+      <ul class="contact__list reveal">
+        <li><span>Email</span><a href="mailto:abogadaflorenciavelazques@gmail.com" data-track="email">abogadaflorenciavelazques@gmail.com</a></li>
+        <li><span>Estudio</span><a href="https://maps.app.goo.gl/goGy7ivc9SQD79vU8" target="_blank" rel="noopener">B° Mirasoles, Mz. 498 A, casa 15 · Ciudad de Salta</a></li>
+        <li><span>Horario</span>Atención con turno previo</li>
+      </ul>
+
+      <div class="socials reveal">
+        <a href="https://www.instagram.com/abg.florencia/" target="_blank" rel="noopener" aria-label="Instagram" data-track="instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61558880305161" target="_blank" rel="noopener" aria-label="Facebook" data-track="facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+        <a href="https://wa.me/5493876570793" target="_blank" rel="noopener" aria-label="WhatsApp" data-wa="redes"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+
+    <form class="form reveal" name="contacto" method="POST" action="/gracias.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="contacto" />
+      <input type="hidden" name="origen" value="" />
+      <p class="hp"><label>No completar: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+      <h3>Formulario de consulta</h3>
+      <div class="field">
+        <label for="f-nombre">Nombre y apellido</label>
+        <input id="f-nombre" name="nombre" type="text" autocomplete="name" required />
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-tel">WhatsApp / teléfono</label>
+          <input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9+()\s-]{7,}" />
+        </div>
+        <div class="field">
+          <label for="f-mail">Email <small>(opcional)</small></label>
+          <input id="f-mail" name="email" type="email" autocomplete="email" />
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-perfil">Soy…</label>
+          <select id="f-perfil" name="perfil">
+            <option>Pyme / empresa</option>
+            <option>Emprendedor/a</option>
+            <option>Empleador/a</option>
+            <option>Particular</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-area">Tema</label>
+          <select id="f-area" name="area">
+            <option>Derecho tributario</option>
+            <option>Derecho societario</option>
+            <option>Derecho laboral (empleadores)</option>
+            <option>Otra área</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-msg">Contame brevemente tu consulta</label>
+        <textarea id="f-msg" name="mensaje" rows="4" required></textarea>
+      </div>
+      <p class="form__note">No incluyas datos sensibles: los vemos en la consulta.</p>
+      <button class="btn btn--solid btn--block" type="submit">Enviar consulta</button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <svg class="brand__mark" aria-hidden="true"><use href="#fv"/></svg>
+      <div>
+        <strong>Florencia Velazques A.</strong>
+        <span>Estudio Jurídico Integral Velazques Ayarde</span>
+      </div>
+    </div>
+    <nav class="footer__nav" aria-label="Pie de página">
+      <a href="#areas">Áreas</a><a href="#sobre-mi">Sobre mí</a><a href="#recursos">Recursos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p class="footer__legal">© <span data-year>2026</span> Estudio Jurídico Integral Velazques Ayarde · Salta, Argentina.<br />
+      El contenido de este sitio es informativo y no reemplaza una consulta profesional.</p>
+  </div>
 </footer>
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  const track = document.querySelector('.carousel-track');
-  const carousel = document.querySelector('.carousel-container');
-  let isHovered = false;
-  let mouseX = 0;
-  let baseSpeed = 1; // Velocidad base (positivo = derecha, antihorario)
-  let currentSpeed = baseSpeed;
-  let position = 0;
-  let animationId;
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" href="https://wa.me/5493876570793" data-wa="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
 
-  function animate() {
-    if (isHovered) {
-      const rect = carousel.getBoundingClientRect();
-      const centerX = rect.left + rect.width / 2;
-      // Si mouse a la izquierda del centro, acelera a la derecha (antihorario)
-      // Si a la derecha, acelera a la izquierda (horario)
-      const direction = mouseX < centerX ? 1 : -1;
-      currentSpeed = baseSpeed * 3 * direction; // Acelera en la dirección
-    } else {
-      currentSpeed = baseSpeed; // Vuelve a velocidad base
-    }
+<!-- Íconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.07.9.92-2.99-.2-.31a8.2 8.2 0 1 1 6.83 3.73Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-1.97-1.22 7.4 7.4 0 0 1-1.37-1.7c-.14-.25 0-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.8 2.8 0 0 0-.86 2.07 4.8 4.8 0 0 0 1 2.56c.13.17 1.73 2.64 4.2 3.7.58.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.23-.17-.48-.29Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2.9h10A4.1 4.1 0 0 1 21.1 7v10a4.1 4.1 0 0 1-4.1 4.1H7A4.1 4.1 0 0 1 2.9 17V7A4.1 4.1 0 0 1 7 2.9Z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21.9v-7.7h2.6l.4-3h-3V9.3c0-.9.3-1.5 1.5-1.5h1.6V5.1a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6v7.7h3.1Z"/></symbol>
+</svg>
 
-    position += currentSpeed;
-    // Reset position para loop infinito
-    const itemWidth = window.innerWidth <= 768 ? 200 : 250;
-    const trackWidth = itemWidth * 7; // Ancho de 7 tarjetas
-    if (position >= trackWidth) {
-      position = 0;
-    } else if (position < 0) {
-      position = trackWidth;
-    }
-
-    track.style.transform = `translateX(-${position}px)`;
-    animationId = requestAnimationFrame(animate);
-  }
-
-  // Eventos del mouse
-  carousel.addEventListener('mouseenter', (e) => {
-    isHovered = true;
-    mouseX = e.clientX;
-  });
-
-  carousel.addEventListener('mousemove', (e) => {
-    mouseX = e.clientX;
-  });
-
-  carousel.addEventListener('mouseleave', () => {
-    isHovered = false;
-  });
-
-  // Eventos touch para móvil
-  carousel.addEventListener('touchstart', (e) => {
-    isHovered = true;
-    mouseX = e.touches[0].clientX;
-  });
-
-  carousel.addEventListener('touchmove', (e) => {
-    mouseX = e.touches[0].clientX;
-  });
-
-  carousel.addEventListener('touchend', () => {
-    isHovered = false;
-  });
-
-  // Iniciar animación
-  animate();
-
-  // Navbar toggle
-  const toggler = document.querySelector('.navbar-toggler');
-  const menu = document.querySelector('.navbar-menu');
-  if(toggler && menu) {
-    toggler.onclick = function() {
-      menu.classList.toggle('active');
-    };
-  }
-});
-</script>
-</body></html>
+</body>
+</html>
