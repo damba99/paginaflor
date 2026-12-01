@@ -4,6 +4,7 @@
    ========================================================= */
 
 :root {
+  color-scheme: only light; /* la página es siempre clara: evita el modo oscuro forzado del navegador */
   /* Paleta de marca */
   --verde: #4F6A4D;          /* verde oscuro del logo */
   --verde-hondo: #34472F;    /* fondo profundo */
